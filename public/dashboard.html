@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+</head>
+<body>
+<h1>Analytics Logs</h1>
+<div id="logs"></div>
+<script src="../js/dashboard.js"></script>
+<script>
+let p = prompt("Password:");
+if(p !== "admin123") {
+   document.body.innerHTML="Unauthorized";
+}
+</script>
+</body>
+</html>
